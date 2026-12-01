@@ -1,0 +1,19 @@
+display_name: "人事档案数字化招投标商机雷达"
+display_name_en: "Personnel Archives Digitization Tender Opportunity Radar"
+short_description: "发现人事档案数字化招投标线索，核验加工服务、系统建设与运维边界"
+description: "查询人事档案数字化、干部人事档案数字化、职工人事档案数字化及人事档案管理系统的采购、中标与采购意向公告，覆盖数字化加工、扫描与图像处理、目录著录与条目建库、数据挂接与质量验收、专项审核、管理系统新建与升级、电子人事档案库、集成实施、历史数据迁移及运维服务；具体档案门类、卷数与页数、加工工序、技术参数、系统模块、安全保密要求、部署方式与许可数量以公告及采购文件原文为准，不预设固定配置。默认全国近30个自然日第1页，按需核验建设性质、加工范围、档案门类与数量、质量验收、系统范围、接口集成、数据迁移、信创与等保及涉密要求、金额口径与服务期限，分析默认近6个月有限样本。区分数字化加工服务、扫描著录劳务、管理系统建设开发、软件许可与SaaS订阅、集成实施、运维服务及配套硬件；综合档案一体化平台、独立OCR识别软件、人力资源数字化管理平台、招采资料归档整理、人事档案事务性外包、纸质档案托管寄存、库房密集架与扫描硬件及通用信息化大包不自动纳入。不索取或展示干部员工个人信息与涉密档案内容。关键词命中不等于确定商机或投标资格。"
+default_prompt: "使用 $personnel-archive-digitization-tender-opportunity-radar 查找人事档案数字化招投标商机，并依据公告核验数字化加工范围、档案门类与数量、质量验收、系统建设或运维范围及安全保密要求。"
+examples_zh:
+  - "查全国近30天人事档案数字化采购公告，先看第1页。"
+  - "核验这份招标是否明确写出人事档案的数字化加工范围、档案门类与数量、质量验收要求、系统建设或运维范围及安全保密要求。"
+  - "分析近6个月人事档案数字化招投标公告的地区分布，区分数字化加工服务、管理系统建设与运维服务，说明样本范围与限制。"
+examples_en:
+  - "Find personnel archives digitization procurement notices nationwide from the last 30 days and show the first page."
+  - "Verify whether this tender states the digitization scope, archive category and volume, quality acceptance, system or maintenance scope and security requirements for personnel archives."
+  - "Analyze the regional distribution of personnel archives digitization tenders over the last six months, separating digitization services, management system builds and maintenance, and state the sample limits."
+interface:
+  display_name: "人事档案数字化招投标商机雷达"
+  short_description: "发现人事档案数字化招投标线索，核验加工服务、系统建设与运维边界"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $personnel-archive-digitization-tender-opportunity-radar 查找并核验人事档案数字化招投标商机。"
